@@ -1,0 +1,17 @@
+{
+  "name": "PlateCraft — Smart Recipe & Meal Planner",
+  "short_name": "PlateCraft",
+  "description": "Drag-and-drop weekly meal planner with auto-planning, pantry matching, voice cook mode, and smart grocery lists.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0b1f",
+  "theme_color": "#0f0b1f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

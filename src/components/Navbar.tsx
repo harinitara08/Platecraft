@@ -82,7 +82,7 @@ export function Navbar({
                 key={item.id}
                 type="button"
                 onClick={() => onTabChange(item.id)}
-                className={`relative rounded-full px-4 py-1.5 text-[13.5px] font-semibold transition-all duration-300 active:scale-95 ${
+                className={`relative whitespace-nowrap rounded-full px-3.5 py-1.5 text-[13.5px] font-semibold transition-all duration-300 active:scale-95 lg:px-4 ${
                   active
                     ? 'btn-emerald'
                     : 'text-forest/75 hover:bg-surface hover:text-forest'
@@ -136,7 +136,7 @@ export function Navbar({
           <button
             type="button"
             onClick={onOpenAddRecipe}
-            className="btn-emerald btn-shimmer inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[13.5px] font-semibold"
+            className="btn-emerald btn-shimmer inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2 text-[13.5px] font-semibold"
           >
             <Plus className="h-4 w-4" strokeWidth={2.4} />
             <span className="hidden sm:inline">Add Recipe</span>
